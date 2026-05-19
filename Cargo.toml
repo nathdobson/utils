@@ -1,4 +1,5 @@
 [workspace]
+resolver = "2"
 members = [
     "blobby",
     "block-buffer",
@@ -19,3 +20,4 @@ members = [
 
 [profile.dev]
 opt-level = 2
+
